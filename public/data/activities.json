@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:02:55.717Z",
+  "updatedAt": "2026-12-06T14:02:29.366Z",
   "source": "strava",
   "activities": [
     {
@@ -250,6 +250,16 @@
       "name": "Evening Run",
       "distanceM": 5585,
       "movingTimeS": 2180,
+      "elevationM": 23
+    },
+    {
+      "id": "21168655413",
+      "date": "2026-11-29",
+      "startLocal": "2026-11-29T15:23:02",
+      "type": "run",
+      "name": "Afternoon Run",
+      "distanceM": 13011,
+      "movingTimeS": 4548,
       "elevationM": 23
     }
   ]
